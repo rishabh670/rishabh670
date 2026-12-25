@@ -84,7 +84,7 @@ An end-to-end data analytics project focused on analyzing e-commerce transaction
 ## Connect With Me
 
 - GitHub: https://github.com/rishabh670
-- LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
+- LinkedIn: www.linkedin.com/in/rishabh-kumar-9768bb361
 
 ---
 
