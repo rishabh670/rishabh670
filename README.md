@@ -94,13 +94,3 @@ An end-to-end data analytics project focused on analyzing e-commerce transaction
 
 
 
-## Power BI Dashboard
-
-### Page 1 — E-Commerce Overview
-![E-Commerce Overview](https://raw.githubusercontent.com/rishabh670/E-COMMERCE-CUSTOMER-BEHAVIOUR-ANALYSIS/main/Power%20BI/Screenshot%202026-12-25%20142508.png)
-
-### Page 2 — Customer Segmentation
-![Customer Segmentation](https://raw.githubusercontent.com/rishabh670/E-COMMERCE-CUSTOMER-BEHAVIOUR-ANALYSIS/main/Power%20BI/Screenshot%202026-12-25%20142531.png)
-
-### Page 3 — RFM Analysis
-![RFM Analysis](https://raw.githubusercontent.com/rishabh670/E-COMMERCE-CUSTOMER-BEHAVIOUR-ANALYSIS/main/Power%20BI/Screenshot%202026-12-25%20142548.png)
