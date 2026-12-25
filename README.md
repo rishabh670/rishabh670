@@ -1,16 +1,93 @@
-## Hi there 👋
 
-<!--
-**rishabh670/rishabh670** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Rishabh Kumar</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Data Analytics | Python | SQL | Power BI | Excel</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Turning raw data into meaningful insights and better business decisions.
+</p>
+
+---
+
+## About Me
+
+I'm a B.Tech Computer Science student specializing in Data Science, with an interest in Data Analytics and Business Intelligence.
+
+I enjoy working with datasets, discovering patterns, analyzing customer behavior, and transforming data into actionable business insights.
+
+- 🎓 B.Tech CSE (Data Science)
+- 📊 Interested in Data Analytics and Business Intelligence
+- 💻 Working with Python, SQL, Excel and Power BI
+- 🌱 Continuously developing my analytical and technical skills
+
+---
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Data Analysis | Pandas, NumPy |
+| Database | MySQL, SQL |
+| Data Visualization | Power BI, Matplotlib, Seaborn |
+| Spreadsheet | Microsoft Excel |
+| Tools | Jupyter Notebook, VS Code, Git, GitHub |
+
+---
+
+## Featured Project
+
+### E-Commerce Customer Behavior Analysis
+
+An end-to-end data analytics project focused on analyzing e-commerce transactions and understanding customer purchasing behavior.
+
+**Project Overview**
+
+- Analyzed approximately 524,878 transaction records.
+- Studied purchasing patterns and customer behavior.
+- Analyzed repeat customer purchasing activity.
+- Explored customer trends and business performance.
+- Used data analysis to identify meaningful business insights.
+
+**Dataset Overview**
+
+| Metric | Value |
+|---|---:|
+| Transaction Records | 524,878 |
+| Customers | 4,338 |
+| Repeat Purchase Rate | 65.58% |
+
+**Technologies Used**
+
+- Python
+- Pandas
+- NumPy
+- SQL
+- Power BI
+
+**Project Repository**
+
+[View E-Commerce Customer Behavior Analysis](https://github.com/rishabh670/E-COMMERCE-CUSTOMER-BEHAVIOUR-ANALYSIS)
+
+---
+
+## Currently Learning
+
+- Advanced SQL
+- Python for Data Analysis
+- Microsoft Excel
+- Power BI Dashboard Development
+- Business Intelligence
+
+---
+
+## Connect With Me
+
+- GitHub: https://github.com/rishabh670
+- LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
+
+---
+
+<p align="center">
+  <i>Learning continuously. Analyzing deeply. Growing through data.</i>
+</p>
